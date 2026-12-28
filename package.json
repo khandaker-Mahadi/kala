@@ -1,0 +1,22 @@
+{
+  "name": "sara-ai-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sara AI API for Vercel and local Node.js development",
+  "type": "module",
+  "main": "src/app.js",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node src/local-server.js",
+    "dev": "node --watch src/local-server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6"
+  }
+}
